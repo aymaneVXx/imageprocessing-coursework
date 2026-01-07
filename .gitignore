@@ -1,0 +1,28 @@
+# Environnements Python
+env/
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Jupyter / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Fichiers lourds / datasets / sorties (à ajuster selon ton besoin)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.tiff
+*.tif
+*.png
+*.jpg
+*.jpeg
+
+# Résultats / builds
+results/
+output/
